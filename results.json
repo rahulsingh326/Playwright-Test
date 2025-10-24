@@ -1,0 +1,840 @@
+{
+  "config": {
+    "configFile": "D:\\JenkinsPlaywright\\playwright.config.js",
+    "rootDir": "D:/JenkinsPlaywright/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        null
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ],
+      [
+        "D:\\JenkinsPlaywright\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "outputFolder": "my-allure-results"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/JenkinsPlaywright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/JenkinsPlaywright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Calander.spec.js",
+      "file": "Calander.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "calander user case ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5575,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Selected Date is  2027-06-15\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:20:48.805Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e28dc30a67f6ef0e423e-d2122e06f02df7547123",
+          "file": "Calander.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "example.spec.js",
+      "file": "example.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "has title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4806,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:20:48.508Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-789f2e48002c951b3d78",
+          "file": "example.spec.js",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "get started link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2938,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:20:59.346Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dd9b2edffe9b7501040c-43eefb96e564932f3bac",
+          "file": "example.spec.js",
+          "line": 11,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "MoreValidation.spec.js",
+      "file": "MoreValidation.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "More Validation, Hidden element ,JavaScript popup and others",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 8464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:20:48.565Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6812fe09853758c7812c-ebda0304743bcb224329",
+          "file": "MoreValidation.spec.js",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "Screeen Shot Capture Method",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6418,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:04.612Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6812fe09853758c7812c-fc2da5607ec3f6a7c934",
+          "file": "MoreValidation.spec.js",
+          "line": 22,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "NetworkIntercept2.spec.js",
+      "file": "NetworkIntercept2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "@QW Security test request intercept",
+          "ok": true,
+          "tags": [
+            "QW"
+          ],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 8407,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:20:48.606Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2fa6c0d988a11af18de5-6a8aa01275b84ccde94a",
+          "file": "NetworkIntercept2.spec.js",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "playwright.spec.js",
+      "file": "playwright.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "playwright special locators",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2123,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:02.188Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0ac8fa48eea3b8acc367-34489ac979bf3ec32d60",
+          "file": "playwright.spec.js",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "Playwright Special locators",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2769,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:04.392Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0ac8fa48eea3b8acc367-777707d078c807803b99",
+          "file": "playwright.spec.js",
+          "line": 15,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "UIBasictest.spec.js",
+      "file": "UIBasictest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "first playwright test case",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3572,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Google page title iis\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:02.468Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "98f4cd69400e6dd94765-661258c00f72df614310",
+          "file": "UIBasictest.spec.js",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "Second playwrigt test case using Browser context Refrece",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7542,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "LoginPage Practise | Rahul Shetty Academy\n"
+                    },
+                    {
+                      "text": "Nokia Edge\n"
+                    },
+                    {
+                      "text": "iphone X\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:06.105Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "98f4cd69400e6dd94765-1a37bcf5e860e8c7e329",
+          "file": "UIBasictest.spec.js",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "test for dropdown , readio button",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2818,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "\u001b[33mtrue\u001b[39m\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:13.756Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "98f4cd69400e6dd94765-d6b30b2b38041f323054",
+          "file": "UIBasictest.spec.js",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "test of multiple window",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1803,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "mentor@rahulshettyacademy.com\n"
+                    },
+                    {
+                      "text": "mentor\n"
+                    },
+                    {
+                      "text": "rahulshettyacademy.com\n"
+                    },
+                    {
+                      "text": "rahulshettyacademy\n"
+                    },
+                    {
+                      "text": "com\n"
+                    },
+                    {
+                      "text": "rahulshettyacademy\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:16.753Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "98f4cd69400e6dd94765-eac2fedd675d6f297891",
+          "file": "UIBasictest.spec.js",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "test_record and playback ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "location": {
+                    "file": "D:\\JenkinsPlaywright\\tests\\UIBasictest.spec.js",
+                    "line": 91,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:18.619Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "D:\\JenkinsPlaywright\\tests\\UIBasictest.spec.js",
+                        "line": 91,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "98f4cd69400e6dd94765-b81f59026925927571fc",
+          "file": "UIBasictest.spec.js",
+          "line": 91,
+          "column": 6
+        }
+      ]
+    },
+    {
+      "title": "UIClient.spec.js",
+      "file": "UIClient.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "@Web Client App login",
+          "ok": true,
+          "tags": [
+            "Web"
+          ],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5540,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[ \u001b[32m'ZARA COAT 3'\u001b[39m, \u001b[32m'ADIDAS ORIGINAL'\u001b[39m, \u001b[32m'iphone 13 pro'\u001b[39m ]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:03.782Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5593777685b5b5594fd5-9c4127aa288eda49e2f1",
+          "file": "UIClient.spec.js",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "UIEndToEnd.spec.js",
+      "file": "UIEndToEnd.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Web Client App login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10232,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[ \u001b[32m'ZARA COAT 3'\u001b[39m, \u001b[32m'ADIDAS ORIGINAL'\u001b[39m, \u001b[32m'iphone 13 pro'\u001b[39m ]\n"
+                    },
+                    {
+                      "text": " | 68f8cc3df669d6cb0a24a59e | \n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:07.333Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8a69fc187fe886dbde19-6c4de37e8a6f4f1e6a90",
+          "file": "UIEndToEnd.spec.js",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "WebAPITest.spec.js",
+      "file": "WebAPITest.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Web Client App login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2558,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTM1NjY5LCJleHAiOjE3OTI2OTMyNjl9.qkVP0FPLRcMJ_GO0je-AUYrO57X50kRDAuiCUHK64hw\n"
+                    },
+                    {
+                      "text": "{\n  orders: [ \u001b[32m'68f8cc35f669d6cb0a24a567'\u001b[39m ],\n  productOrderId: [ \u001b[32m'68a961459320a140fe1ca57a'\u001b[39m ],\n  message: \u001b[32m'Order Placed Successfully'\u001b[39m\n}\n"
+                    },
+                    {
+                      "text": "68f8cc35f669d6cb0a24a567\n"
+                    },
+                    {
+                      "text": "[ \u001b[32m'ZARA COAT 3'\u001b[39m, \u001b[32m'ADIDAS ORIGINAL'\u001b[39m, \u001b[32m'iphone 13 pro'\u001b[39m ]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:09.453Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97a42ffe256a88cb49e6-18dfb850ae6985ad1ee8",
+          "file": "WebAPITest.spec.js",
+          "line": 40,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "WebAPITestFull.spec.js",
+      "file": "WebAPITestFull.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "@API Place the order",
+          "ok": true,
+          "tags": [
+            "API"
+          ],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2683,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTM1NjcxLCJleHAiOjE3OTI2OTMyNzF9.-gHFUydc_sCqzfOgYUo75UyiAb_gHZ-hOvFj02b2zl4\n"
+                    },
+                    {
+                      "text": "{\n  orders: [ \u001b[32m'68f8cc37f669d6cb0a24a571'\u001b[39m ],\n  productOrderId: [ \u001b[32m'68a961459320a140fe1ca57a'\u001b[39m ],\n  message: \u001b[32m'Order Placed Successfully'\u001b[39m\n}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-10-22T12:21:11.169Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b63d2cdeb9b0d6c93220-d71a8ddef674ac1f7a6a",
+          "file": "WebAPITestFull.spec.js",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-22T12:20:45.357Z",
+    "duration": 33537.885,
+    "expected": 16,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

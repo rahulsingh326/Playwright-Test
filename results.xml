@@ -1,0 +1,118 @@
+<testsuites id="" name="" tests="17" failures="0" skipped="1" errors="0" time="33.537885">
+<testsuite name="Calander.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="5.575" errors="0">
+<testcase name="calander user case " classname="Calander.spec.js" time="5.575">
+<system-out>
+<![CDATA[Selected Date is  2027-06-15
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="2" failures="0" skipped="0" time="7.744" errors="0">
+<testcase name="has title" classname="example.spec.js" time="4.806">
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="2.938">
+</testcase>
+</testsuite>
+<testsuite name="MoreValidation.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="2" failures="0" skipped="0" time="14.882" errors="0">
+<testcase name="More Validation, Hidden element ,JavaScript popup and others" classname="MoreValidation.spec.js" time="8.464">
+</testcase>
+<testcase name="Screeen Shot Capture Method" classname="MoreValidation.spec.js" time="6.418">
+</testcase>
+</testsuite>
+<testsuite name="NetworkIntercept2.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="8.407" errors="0">
+<testcase name="@QW Security test request intercept" classname="NetworkIntercept2.spec.js" time="8.407">
+</testcase>
+</testsuite>
+<testsuite name="playwright.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="2" failures="0" skipped="0" time="4.892" errors="0">
+<testcase name="playwright special locators" classname="playwright.spec.js" time="2.123">
+</testcase>
+<testcase name="Playwright Special locators" classname="playwright.spec.js" time="2.769">
+</testcase>
+</testsuite>
+<testsuite name="UIBasictest.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="5" failures="0" skipped="1" time="15.735" errors="0">
+<testcase name="first playwright test case" classname="UIBasictest.spec.js" time="3.572">
+<system-out>
+<![CDATA[Google page title iis
+]]>
+</system-out>
+</testcase>
+<testcase name="Second playwrigt test case using Browser context Refrece" classname="UIBasictest.spec.js" time="7.542">
+<system-out>
+<![CDATA[LoginPage Practise | Rahul Shetty Academy
+Nokia Edge
+iphone X
+]]>
+</system-out>
+</testcase>
+<testcase name="test for dropdown , readio button" classname="UIBasictest.spec.js" time="2.818">
+<system-out>
+<![CDATA[[33mtrue[39m
+]]>
+</system-out>
+</testcase>
+<testcase name="test of multiple window" classname="UIBasictest.spec.js" time="1.803">
+<system-out>
+<![CDATA[mentor@rahulshettyacademy.com
+mentor
+rahulshettyacademy.com
+rahulshettyacademy
+com
+rahulshettyacademy
+]]>
+</system-out>
+</testcase>
+<testcase name="test_record and playback " classname="UIBasictest.spec.js" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="UIClient.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="5.54" errors="0">
+<testcase name="@Web Client App login" classname="UIClient.spec.js" time="5.54">
+<system-out>
+<![CDATA[[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="UIEndToEnd.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="10.232" errors="0">
+<testcase name="Web Client App login" classname="UIEndToEnd.spec.js" time="10.232">
+<system-out>
+<![CDATA[[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+ | 68f8cc3df669d6cb0a24a59e | 
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="WebAPITest.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="2.558" errors="0">
+<testcase name="Web Client App login" classname="WebAPITest.spec.js" time="2.558">
+<system-out>
+<![CDATA[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTM1NjY5LCJleHAiOjE3OTI2OTMyNjl9.qkVP0FPLRcMJ_GO0je-AUYrO57X50kRDAuiCUHK64hw
+{
+  orders: [ [32m'68f8cc35f669d6cb0a24a567'[39m ],
+  productOrderId: [ [32m'68a961459320a140fe1ca57a'[39m ],
+  message: [32m'Order Placed Successfully'[39m
+}
+68f8cc35f669d6cb0a24a567
+[ [32m'ZARA COAT 3'[39m, [32m'ADIDAS ORIGINAL'[39m, [32m'iphone 13 pro'[39m ]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="WebAPITestFull.spec.js" timestamp="2025-10-22T12:20:45.542Z" hostname="" tests="1" failures="0" skipped="0" time="2.683" errors="0">
+<testcase name="@API Place the order" classname="WebAPITestFull.spec.js" time="2.683">
+<system-out>
+<![CDATA[eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI3ZjZmZmY2NjlkNmNiMGFiMDI3YWUiLCJ1c2VyRW1haWwiOiJqb2IucmFodWxzaW5naEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4ODgwNTgzODk4LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzYxMTM1NjcxLCJleHAiOjE3OTI2OTMyNzF9.-gHFUydc_sCqzfOgYUo75UyiAb_gHZ-hOvFj02b2zl4
+{
+  orders: [ [32m'68f8cc37f669d6cb0a24a571'[39m ],
+  productOrderId: [ [32m'68a961459320a140fe1ca57a'[39m ],
+  message: [32m'Order Placed Successfully'[39m
+}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
